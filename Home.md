@@ -16,3 +16,10 @@ Part 3:
 1. The "Configuration.cs" class (in the Migrations folder) handles the seeding of the database.
 2. In the Package Manager Console, calling the seed method; "add -Migration (name)" method.
 3. by using the addOrUpdate function when adding new records.
+
+Part 4:
+1.put breakpoint within Get: Api/Books method and expand to view results and refresh the show database selected items.
+2.GetBooks()- methods in the bookcontroller.
+3.AuthorId column and ID
+4. By using a virtual Author of object Author and AuthorId property in the model, EF identifies the foreign key. 
+5. At Runtime, circular References is missing a break in collection from database.
