@@ -28,3 +28,8 @@ Part 5:
 1. "Select" statement selects fields within a table to reference, like a pointer.
 2. "Reference() methods points to storage location for reference to where navigation.
 3. "include() method query and creates/set a source and path to data to include.
+
+Part 6:
+1."Install Package" installs a package into Visual Studio.
+2. Knockout.js is a JavaScript library to reference a pre-coded scripts to render on the frondend or browser side and handles data binding.
+3.view model is the ko-script gathering the data and to bind to view.
