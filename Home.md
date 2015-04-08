@@ -26,5 +26,5 @@ Part 4:
 
 Part 5:
 1. "Select" statement selects fields within a table to reference, like a pointer.
-2. "Reference() methods points to storage location.
-3. "include() method
+2. "Reference() methods points to storage location for reference to where navigation.
+3. "include() method query and creates/set a source and path to data to include.
