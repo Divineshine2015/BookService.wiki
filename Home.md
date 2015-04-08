@@ -23,3 +23,8 @@ Part 4:
 3.AuthorId column and ID
 4. By using a virtual Author of object Author and AuthorId property in the model, EF identifies the foreign key. 
 5. At Runtime, circular References is missing a break in collection from database.
+
+Part 5:
+1. "Select" statement selects fields within a table to reference, like a pointer.
+2. "Reference() methods points to storage location.
+3. "include() method
