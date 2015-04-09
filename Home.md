@@ -33,3 +33,8 @@ Part 6:
 1."Install Package" installs a package into Visual Studio.
 2. Knockout.js is a JavaScript library to reference a pre-coded scripts to render on the frondend or browser side and handles data binding.
 3.view model is the ko-script gathering the data and to bind to view.
+
+Part 7:
+1. Data-bind attribute makes the binding values happen.
+2. <ul> element creates a list and <li> tag list the items on the list.
+3.On the App.js  we set the URL to 'api/books page and and call the GetBooks() to load BookDTO data.
