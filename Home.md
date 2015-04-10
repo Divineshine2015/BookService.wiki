@@ -35,10 +35,11 @@ Part 6:
 3.view model is the ko-script gathering the data and to bind to view.
 
 Part 7:
-1. Data-bind attribute makes the binding values happen.
-2. <ul> element creates a list and <li> tag list the items on the list.
-3.On the App.js  we set the URL to 'api/books page and and call the GetBooks() to load BookDTO data.
-
+<ul>
+<li>1. Data-bind attribute makes the binding values happen.</li>
+<li>2. "<ul>" element creates a list and <li> tag list the items on the list.</li>
+<li>3.On the App.js  we set the URL to 'api/books page and and call the GetBooks() to load BookDTO data.</li>
+</ul>
 Part 8:
 1.ko.applyBindings() function my view model data and getBookDetail() manage the details.
 2. Within my view html, the details hyperlink is calls a OnClick() that acts as a switch to enable display.
