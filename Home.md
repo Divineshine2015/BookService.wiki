@@ -37,7 +37,7 @@ Part 6:
 Part 7:
 <ul>
 <li>1. Data-bind attribute makes the binding values happen.</li>
-<li>2. "<ul>" element creates a list and <li> tag list the items on the list.</li>
+<li>2. "ul" element creates a list and "li" tag list the items on the list.</li>
 <li>3.On the App.js  we set the URL to 'api/books page and and call the GetBooks() to load BookDTO data.</li>
 </ul>
 Part 8:
