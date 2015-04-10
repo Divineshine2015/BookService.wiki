@@ -43,3 +43,8 @@ Part 8:
 1.ko.applyBindings() function my view model data and getBookDetail() manage the details.
 2. Within my view html, the details hyperlink is calls a OnClick() that acts as a switch to enable display.
 3.When href link is clicked it runs the getBookDetail() to gather data; and the Details table is loaded from returning js veiwmodel() with self.details dataset object included or loaded.
+
+Part 9:
+1. knockout is binding is getting each value using the "data-bind" attribute on the input fields.
+2. when the select button is clicked newBook() method is called and sets the property value and gets the authorId and adds the record.
+3. Post is the HTTP verb used to the server to add book.
